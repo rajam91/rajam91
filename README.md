@@ -1,4 +1,4 @@
-## Hi, I'm Marwah RAJA
+## Hi, I'm Marwah
 
 M1 Cybersecurity & AI student at EFREI Paris · DevSecOps, AI & Cybersecurity intern
 
