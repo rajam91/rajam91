@@ -4,5 +4,5 @@ M1 Cybersecurity & AI student at EFREI Paris · DevSecOps, AI & Cybersecurity in
 
 ### What I work with
 
-`Python` `Bash` `Ansible` `Git`  `Linux` `Docker` `AWS`  `Wazuh` `Kali Linux` 
+`Python` `Bash` `Ansible` `Git`  `Linux` `Docker` `AWS` `Kali Linux` 
 
